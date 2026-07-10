@@ -1,0 +1,14 @@
+# video files
+data/*.mp4
+data/*.avi
+data/*.mov
+output/*.mp4
+output/*.avi
+output/*.mov
+
+# jupyter
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
