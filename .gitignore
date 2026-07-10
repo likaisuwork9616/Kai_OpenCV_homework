@@ -1,14 +1,40 @@
-# video files
-data/*.mp4
-data/*.avi
-data/*.mov
-output/*.mp4
-output/*.avi
-output/*.mov
+# Virtual environments
+.venv/
+venv/
+env/
 
-# jupyter
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+build/
+dist/
+*.egg-info/
+
+# Jupyter
 .ipynb_checkpoints/
 
-# python
-__pycache__/
-*.pyc
+# Input videos (not committed because of size/copyright)
+video/*
+!video/.gitkeep
+data/*
+!data/.gitkeep
+
+# Generated videos and temporary outputs
+output/*
+!output/.gitkeep
+
+# Downloaded OpenCV models
+models/*
+!models/.gitkeep
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
